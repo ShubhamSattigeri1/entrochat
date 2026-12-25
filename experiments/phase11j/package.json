@@ -1,0 +1,23 @@
+{
+  "name": "entrochat-phase11j",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui"
+  },
+  "dependencies": {
+    "@open-e2ee/signal-protocol-sdk": "^15.0.0",
+    "idb": "^8.0.4"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.45.0",
+    "serve": "^14.2.8",
+    "typescript": "^5.9.3",
+    "vite": "^5.3.0"
+  }
+}

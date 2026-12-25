@@ -1,0 +1,18 @@
+{
+  "session_id": "366ba005-71b9-4ca1-9b23-1250e6869606",
+  "camera": "laptop_webcam",
+  "camera_index": 0,
+  "camera_connection_status": "connected",
+  "capture_status": "completed",
+  "frames_captured": 0,
+  "frames_processed": 0,
+  "frames_rejected": 0,
+  "samples_collected": 0,
+  "health_status": "unknown",
+  "entropy_status": "unknown",
+  "capture_duration_seconds": 16.579,
+  "camera_release_status": "released",
+  "error": null,
+  "production_ready": false,
+  "generated_at": "2026-11-28T18:51:07.150773+00:00"
+}

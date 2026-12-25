@@ -1,0 +1,33 @@
+# Main-app Playwright run — 2026-12-17, backend on scratch SQLite DB, vite dev :5173
+# Result: 1 passed, 4 failed
+  ✘  1 [chromium] › tests-e2e\alice-bob-e2ee.spec.ts:146:3 › Alice-Bob E2EE Integration › Alice and Bob can establish E2EE session and exchange messages (37.5s)
+  ✘  2 [chromium] › tests-e2e\alice-bob-e2ee.spec.ts:179:3 › Alice-Bob E2EE Integration › Session persists after browser refresh (30.6s)
+  ✘  3 [chromium] › tests-e2e\alice-bob-e2ee.spec.ts:208:3 › Alice-Bob E2EE Integration › Backend only stores ciphertext (30.1s)
+  ✘  4 [chromium] › tests-e2e\alice-bob-e2ee.spec.ts:247:3 › Security Verification › Identity verification UI is accessible (15.4s)
+  ✓  5 [chromium] › tests-e2e\alice-bob-e2ee.spec.ts:255:3 › Security Verification › Unverified identity shows warning (207ms)
+
+## Backend request summary (uuids redacted)
+     64 "GET /api/v1/prekeys/<uuid>/1/inventory HTTP/1.1" 200
+     35 "POST /api/v1/prekeys/<uuid>/1 HTTP/1.1" 200
+     35 "POST /api/v1/identity/<uuid>/1 HTTP/1.1" 200
+     35 "GET /api/v1/prekeys/<uuid>/1/count HTTP/1.1" 200
+     12 "GET /api/conversations/<uuid>/messages HTTP/1.1" 200
+     12 "GET /api/conversations HTTP/1.1" 200
+      7 "POST /api/v1/ws/ticket HTTP/1.1" 201
+      6 "POST /api/v1/devices/<uuid> HTTP/1.1" 201
+      6 "POST /api/v1/auth/device-token HTTP/1.1" 201
+      6 "POST /api/participants HTTP/1.1" 201
+      3 "POST /api/conversations/<uuid>/join HTTP/1.1" 200
+      3 "POST /api/conversations HTTP/1.1" 201
+      1 "GET /healthz HTTP/1.1" 200
+
+## Scratch DB after run
+participants 6, devices 6, prekeys 72 (ecSignedPreKey 6, kemLastResortPreKey 6, kemOneTimePreKey 60, ecPreKey 0), envelopes 0, messages 0
+
+## Alice failure snapshot (test 1)
+          - text: 🔒 End-to-End Encrypted
+        - text: Alice
+        - generic [ref=e31]: YOU
+    - alert [ref=e37]: No recipient found
+      - textbox "Write a message" [active] [ref=e39]:
+        - text: Hello Bob from Alice!

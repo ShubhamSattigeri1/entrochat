@@ -1,0 +1,27 @@
+{
+  "database": "isolated live browser-test SQLite database outside the repository",
+  "counts": {
+    "participants": 458,
+    "conversations": 230,
+    "messages": 0,
+    "devices": 391,
+    "prekeys": 19210,
+    "envelopes": 403,
+    "device_tokens": 987
+  },
+  "envelopeStatusCounts": {
+    "acknowledged": 378,
+    "pending": 25
+  },
+  "envelopesInspected": 403,
+  "allEnvelopesHaveCiphertextField": true,
+  "plaintextMarkersFound": [],
+  "payloadsContainPlaintextField": false,
+  "deviceIdentityRowsWithPrivateKeyFieldNames": 0,
+  "notes": [
+    "Only sanitized metadata is recorded; no raw tokens, private keys, public keys, or ciphertext are included.",
+    "The messages table is the legacy plaintext compatibility store; the main E2EE path uses envelopes.",
+    "Marker checks cover maintained-app and Phase 11J test plaintext prefixes; schema and ciphertext checks cover every envelope."
+  ],
+  "passed": true
+}

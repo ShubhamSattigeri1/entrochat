@@ -1,0 +1,22 @@
+ENTROCHAT - PHASE 4 RESIDUAL ANALYSIS
+=============================================
+Capture directory: C:\Users\Admin\OneDrive\Desktop\Shubham\Encrypt\EntroChat\reports\phase4_static\20261128_010628
+Frames analyzed: 488
+
+RAW IMAGE
+Mean intensity: 133.5558
+Mean frame standard deviation: 50.4920
+Mean raw temporal correlation: 0.995020
+Mean raw frame difference: 3.769929
+
+HIGH-PASS RESIDUAL
+Mean residual standard deviation: 3.532390
+Mean absolute residual: 2.326848
+Mean residual temporal correlation: 0.534713
+Mean residual frame difference: 2.502579
+
+IMPORTANT
+Residuals are produced by subtracting a Gaussian-blurred
+image from each processed webcam frame.
+They are not isolated sensor noise and are not a validated
+cryptographic entropy estimate.

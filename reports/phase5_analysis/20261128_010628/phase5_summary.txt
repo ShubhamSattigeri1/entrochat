@@ -1,0 +1,28 @@
+ENTROCHAT - PHASE 5 TEMPORAL ANALYSIS
+=============================================
+Frames analyzed: 488
+Pixel locations sampled: 660
+Grid spacing: 20 pixels
+
+RAW PIXEL TEMPORAL STANDARD DEVIATION
+Mean: 6.070373
+Median: 3.713832
+
+RESIDUAL PIXEL TEMPORAL STANDARD DEVIATION
+Mean: 2.545546
+Median: 2.272135
+
+RAW PIXEL AUTOCORRELATION
+Lag 1: 0.240002
+Lag 2: 0.232364
+Lag 5: 0.225244
+
+RESIDUAL PIXEL AUTOCORRELATION
+Lag 1: 0.065685
+Lag 2: 0.048551
+Lag 5: 0.045222
+
+LIMITATION
+These measurements characterize processed webcam output.
+They do not establish independent or cryptographically
+unpredictable sensor noise.

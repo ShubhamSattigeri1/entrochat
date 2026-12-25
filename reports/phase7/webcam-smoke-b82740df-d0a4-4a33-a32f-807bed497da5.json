@@ -1,0 +1,25 @@
+{
+  "session_id": "b82740df-d0a4-4a33-a32f-807bed497da5",
+  "camera": "laptop_webcam",
+  "camera_index": 0,
+  "camera_backend": "MSMF",
+  "actual_resolution": [
+    640,
+    480
+  ],
+  "actual_fps": 30.0,
+  "camera_connection_status": "connected",
+  "capture_status": "pipeline_error",
+  "frames_captured": 1,
+  "frames_processed": 0,
+  "frames_rejected": 0,
+  "samples_collected": 0,
+  "health_status": "suspended",
+  "entropy_status": "unknown",
+  "initialization_duration_seconds": 19.297,
+  "capture_duration_seconds": 0.657,
+  "camera_release_status": "released",
+  "error": "HealthFailureError: repetition_count: Same value repeated 64 times; adaptive_proportion: Most common value occurs 942/1024 times",
+  "production_ready": false,
+  "generated_at": "2026-11-28T18:57:24.958639+00:00"
+}

@@ -1,0 +1,2 @@
+filename,width,height,mean,std,min,max,unique_values,sha256,dimensions_match_previous,temporal_correlation,difference_mean,difference_std,identical_pixels
+WhatsApp Image 2026-11-27 at 5.49.40 PM.jpeg,1600,1200,112.00208282470703,70.06842041015625,0,255,256,b7c2d2fc7913331a3fec3c25e71f81bc8f4c3ecbf6e60e689571c39ae2ba52fe,False,,,,

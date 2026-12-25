@@ -1,0 +1,21 @@
+{
+  "dataset_id": "webcam-20261128T194423Z-0564286d",
+  "session_id": "0564286d-3979-4e00-94b2-ac94364ccbf6",
+  "source_type": "real",
+  "camera_index": 0,
+  "requested_resolution": [
+    640,
+    480
+  ],
+  "frames_saved": 1325,
+  "frames_rejected": 0,
+  "warmup_seconds_configured": 5.0,
+  "recording_seconds_configured": 60.0,
+  "recording_seconds_actual": 60.219,
+  "capture_status": "completed",
+  "camera_release_status": "released",
+  "entropy_status": "unknown",
+  "error": null,
+  "manifest_path": "C:\\Users\\Admin\\OneDrive\\Desktop\\Shubham\\Encrypt\\EntroChat\\reports\\phase8\\real_dataset\\repeated_sessions\\session_01\\manifest.csv",
+  "generated_at": "2026-11-28T19:46:02.213019+00:00"
+}

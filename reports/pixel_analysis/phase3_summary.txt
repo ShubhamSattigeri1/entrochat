@@ -1,0 +1,28 @@
+ENTROCHAT - PHASE 3 PIXEL ANALYSIS
+==========================================
+Capture folder: C:\Users\Admin\OneDrive\Desktop\Shubham\Encrypt\EntroChat\reports\captured_frames\20261128_005411
+Frames analyzed: 29
+Frames skipped: 0
+Frame dimensions: 640 x 480
+Total pixel samples: 8,908,800
+
+COMBINED INTENSITY STATISTICS
+Mean intensity: 121.8812
+Standard deviation: 47.9070
+Unique intensity values: 166
+Shannon entropy: 7.0565 bits/pixel
+
+SPATIAL CORRELATION
+Mean horizontal correlation: 0.981141
+Mean vertical correlation: 0.978342
+
+CONSECUTIVE SAVED FRAME COMPARISON
+Mean temporal correlation: 0.328913
+Mean absolute difference: 40.6868
+Mean changed-pixel fraction: 0.963782
+Exact duplicate frame pairs: 0
+
+IMPORTANT LIMITATION
+These are descriptive image statistics, not a validated
+cryptographic entropy estimate or NIST SP 800-90B assessment.
+The frames are processed webcam images, not raw sensor samples.

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Phase 11A - E2EE POC</title>
+    <style>
+      body { font-family: system-ui, sans-serif; max-width: 1000px; margin: 2rem auto; padding: 0 1rem; }
+      .container { display: flex; gap: 2rem; flex-wrap: wrap; }
+      .panel { flex: 1; min-width: 300px; border: 1px solid #ddd; border-radius: 8px; padding: 1rem; background: #fafafa; }
+      .panel h2 { margin-top: 0; }
+      .log { font-family: monospace; font-size: 0.85rem; white-space: pre-wrap; max-height: 400px; overflow: auto; background: #111; color: #0f0; padding: 0.5rem; border-radius: 4px; }
+      .log .alice { color: #4af; }
+      .log .bob { color: #f84; }
+      .log .relay { color: #fa4; }
+      .log .system { color: #888; }
+      .log .error { color: #f44; }
+      .log .success { color: #4f4; }
+      button { padding: 0.5rem 1rem; margin: 0.25rem; cursor: pointer; }
+      button:disabled { opacity: 0.5; cursor: not-allowed; }
+      .status { display: inline-block; padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 0.85rem; }
+      .status.connected { background: #4f4; color: #fff; }
+      .status.disconnected { background: #f44; color: #fff; }
+      .status.connecting { background: #fa4; color: #fff; }
+      .panel-controls { margin: 1rem 0; }
+      .message-input { width: 70%; padding: 0.5rem; margin-right: 0.5rem; }
+      .safety-number { font-family: monospace; background: #f0f0f0; padding: 0.5rem; border-radius: 4px; word-break: break-all; }
+    </style>
+    <script type="module" crossorigin src="/assets/index-BLq1TC9O.js"></script>
+  </head>
+  <body>
+    <h1>Phase 11A - E2EE Runtime POC</h1>
+    <p>Alice ↔ Bob encrypted messaging with <code>@open-e2ee/signal-protocol-sdk@15.0.0</code></p>
+    
+    <div class="container">
+      <!-- Alice Panel -->
+      <div class="panel">
+        <h2>Alice <span id="alice-status" class="status disconnected">Disconnected</span></h2>
+        <div class="panel-controls">
+          <button id="alice-init" onclick="initAlice()">Initialize Alice</button>
+          <button id="alice-connect" onclick="connectAlice()" disabled>Connect to Relay</button>
+          <button id="alice-disconnect" onclick="disconnectAlice()" disabled>Disconnect</button>
+        </div>
+        <div>
+          <label>Message: </label>
+          <input type="text" id="alice-message" class="message-input" placeholder="Type a message..." disabled />
+          <button id="alice-send" onclick="aliceSend()" disabled>Send</button>
+        </div>
+        <h3>Safety Number (Alice)</h3>
+        <div id="alice-safety" class="safety-number">Not generated</div>
+        <button id="alice-verify" onclick="verifyAlice()" disabled>Verify Safety Number</button>
+        <h3>Received Messages</h3>
+        <div id="alice-log" class="log"></div>
+      </div>
+
+      <!-- Relay Panel -->
+      <div class="panel">
+        <h2>In-Memory Relay <span id="relay-status" class="status disconnected">Stopped</span></h2>
+        <div class="panel-controls">
+          <button id="relay-start" onclick="startRelay()">Start Relay</button>
+          <button id="relay-stop" onclick="stopRelay()" disabled>Stop Relay</button>
+        </div>
+        <h3>Relay Log</h3>
+        <div id="relay-log" class="log"></div>
+      </div>
+
+      <!-- Bob Panel -->
+      <div class="panel">
+        <h2>Bob <span id="bob-status" class="status disconnected">Disconnected</span></h2>
+        <div class="panel-controls">
+          <button id="bob-init" onclick="initBob()">Initialize Bob</button>
+          <button id="bob-connect" onclick="connectBob()" disabled>Connect to Relay</button>
+          <button id="bob-disconnect" onclick="disconnectBob()" disabled>Disconnect</button>
+        </div>
+        <div>
+          <label>Message: </label>
+          <input type="text" id="bob-message" class="message-input" placeholder="Type a message..." disabled />
+          <button id="bob-send" onclick="bobSend()" disabled>Send</button>
+        </div>
+        <h3>Safety Number (Bob)</h3>
+        <div id="bob-safety" class="safety-number">Not generated</div>
+        <button id="bob-verify" onclick="verifyBob()" disabled>Verify Safety Number</button>
+        <h3>Received Messages</h3>
+        <div id="bob-log" class="log"></div>
+      </div>
+    </div>
+
+    <div style="margin-top: 2rem;">
+      <h2>Test Controls</h2>
+      <div class="panel-controls">
+        <button onclick="testTampering()">Test: Tampered Ciphertext Rejected</button>
+        <button onclick="testReplay()">Test: Replay Handling</button>
+        <button onclick="testWrongIdentity()">Test: Wrong Identity Rejected</button>
+        <button onclick="testRelayConfidentiality()">Test: Relay Confidentiality</button>
+        <button onclick="runAllTests()">Run All Tests</button>
+      </div>
+      <p>
+        Session persistence is not a button: it needs a browser refresh, so the
+        Playwright harness in <code>tests/persistence.spec.ts</code> reloads
+        the page and re-initialises both clients.
+      </p>
+    </div>
+
+  </body>
+</html>

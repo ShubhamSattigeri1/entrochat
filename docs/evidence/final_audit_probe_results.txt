@@ -1,0 +1,80 @@
+# Backend contract/security probe — run 2026-12-17 against in-memory SQLite (create_app('sqlite://'))
+# Command: python -I docs/evidence/final_audit_probe_backend.py src
+[CONFIRMED] P1 device token issued for arbitrary user_id with no credential
+    expected: should be 401
+    actual:   201
+[CONFIRMED] P1b device token issued for non-existent user
+    expected: should be 404/401
+    actual:   201
+[CONFIRMED] P2 register device for another user without auth
+    expected: should be 401
+    actual:   201
+[CONFIRMED] P3 SDK camelCase DeviceRegistration body
+    expected: 422 (contract mismatch)
+    actual:   422
+[CONFIRMED] P4 provision identity for another user without auth
+    expected: should be 401
+    actual:   200
+[CONFIRMED] P5 unauthenticated identity replacement using public commitment
+    expected: should be 401
+    actual:   200; identity now EEEE...
+[CONFIRMED] P6 GET identity for user without identity
+    expected: 404 or null
+    actual:   200 {"version":1,"x25519_public_key":"","ed25519_public_key":""}
+[CONFIRMED] P7 upload prekeys for another user without auth
+    expected: should be 401
+    actual:   200
+[CONFIRMED] P8 bundle uses snake_case keys
+    expected: SDK needs registrationId/ecSignedPreKey/ecOneTimePreKey
+    actual:   ['device_id', 'ec_signed_pre_key', 'identity', 'kem_last_resort_pre_key', 'kem_one_time_pre_key', 'one_time_pre_keys', 'registration_id']
+[CONFIRMED] P9 anonymous callers can exhaust one-time prekeys
+    expected: should require auth + rate limit
+    actual:   2nd bundle otpk=[{'key_id': 2, 'public_key': 'PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP'}], remaining={'count': 0}
+[CONFIRMED] P10 inventory uses snake_case
+    expected: SDK needs ecSignedPreKey/ecOneTimePreKeyCount
+    actual:   ['ec_one_time_pre_key_count', 'ec_signed_pre_key', 'kem_last_resort_pre_key', 'kem_one_time_pre_key_count']
+[CONFIRMED] P11 SDK camelCase Envelope POST /v1/envelopes
+    expected: 422 (contract mismatch)
+    actual:   422
+[CONFIRMED] P12 numeric content_hint (SDK ContentHint enum)
+    expected: 422
+    actual:   422
+[CONFIRMED] P13 well-formed envelope (no conversation_id possible in schema)
+    expected: 201/200 expected by client
+    actual:   500 Internal Server Error
+[CONFIRMED] P13b conversation_id cannot be supplied
+    expected: accepted
+    actual:   422
+[CONFIRMED] P14 REST /v1/envelopes trusts body sender_user_id (no auth)
+    expected: should derive sender from token
+    actual:   see P13: no Authorization required; request reached DB layer
+[CONFIRMED] P15 GET unknown participant
+    expected: 404
+    actual:   500
+[CONFIRMED] P16 WS ticket is single-use
+    expected: second use rejected
+    actual:   rejected code=1008 reason=chat_error
+[CONFIRMED] P16b WS close reason is meaningful
+    expected: WS_TICKET_REVOKED
+    actual:   rejected code=1008 reason=chat_error
+[CONFIRMED] P17 WS ticket refused for non-member
+    expected: 403
+    actual:   403
+[CONFIRMED] P18 any participant can self-join any room (no invite/auth)
+    expected: should be refused
+    actual:   201
+[CONFIRMED] P19 GET /conversations lists every room to anyone
+    expected: scoped to caller
+    actual:   1 rooms
+[CONFIRMED] P20 mark_delivered without auth
+    expected: 401
+    actual:   204
+[CONFIRMED] P21 pull another user's envelopes without auth
+    expected: 401
+    actual:   200
+[CONFIRMED] P22 WS send_envelope (no conversation_id) outcome
+    expected: envelope_ack
+    actual:   sender got: error message_processing_failed Message could not be processed
+[CONFIRMED] P23 envelope idempotency key is global client_message_id (not scoped to sender)
+    expected: scoped (sender,device,client_message_id)
+    actual:   services.py:373-378 code inspection

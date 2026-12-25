@@ -1,0 +1,41 @@
+ENTROCHAT - PHASE 6.2 TEMPORAL DEPENDENCE
+====================================================
+Frames: 488
+Pixel locations: 660
+Total samples: 322080
+
+TEMPORAL CORRELATION ACROSS FIXED PIXELS
+
+LAG 1
+Valid pixel locations: 660
+Mean correlation: 0.065685
+Median correlation: 0.020538
+Mean absolute correlation: 0.091846
+90th percentile absolute correlation: 0.234048
+
+LAG 2
+Valid pixel locations: 660
+Mean correlation: 0.048551
+Median correlation: 0.010776
+Mean absolute correlation: 0.078944
+90th percentile absolute correlation: 0.157783
+
+LAG 5
+Valid pixel locations: 660
+Mean correlation: 0.045222
+Median correlation: 0.019542
+Mean absolute correlation: 0.067300
+90th percentile absolute correlation: 0.144871
+
+LAG 10
+Valid pixel locations: 660
+Mean correlation: 0.025959
+Median correlation: 0.008954
+Mean absolute correlation: 0.058164
+90th percentile absolute correlation: 0.105705
+
+LIMITATIONS
+Correlation tests detect some forms of linear dependence.
+Low correlation does not prove statistical independence.
+These are processed webcam residuals, not validated
+independent entropy samples.

@@ -1,0 +1,30 @@
+ENTROCHAT - PHASE 6.1 RESIDUAL SAMPLE ANALYSIS
+====================================================
+Frames analyzed: 488
+Pixel locations: 660
+Total residual samples: 322080
+
+RESIDUAL VALUE STATISTICS
+Minimum: -31
+Maximum: 28
+Mean: -0.093902
+Standard deviation: 3.703357
+Unique residual values: 59
+Zero-value percentage: 19.0558%
+
+MOST FREQUENT RESIDUAL VALUES
+Value 0: 61375 samples (19.0558%)
+Value 2: 35173 samples (10.9206%)
+Value -2: 33978 samples (10.5496%)
+Value 1: 33265 samples (10.3282%)
+Value -1: 32237 samples (10.0090%)
+Value -3: 29914 samples (9.2878%)
+Value 3: 29575 samples (9.1825%)
+Value -4: 13874 samples (4.3076%)
+Value 4: 13120 samples (4.0735%)
+Value -5: 6365 samples (1.9762%)
+
+IMPORTANT LIMITATION
+This is a distribution of processed webcam residuals.
+Pooling samples does not establish independence.
+These values are not a validated entropy estimate.

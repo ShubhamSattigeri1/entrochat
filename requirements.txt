@@ -1,0 +1,14 @@
+numpy
+pandas
+matplotlib
+pillow
+pillow-heif
+rawpy
+scipy
+pytest
+opencv-python
+fastapi>=0.110,<1
+sqlalchemy>=2,<3
+uvicorn[standard]>=0.29,<1
+httpx>=0.27,<1
+alembic>=1.13,<2

@@ -1,0 +1,2904 @@
+{
+  "networkErrors": [
+    {
+      "label": "Alice",
+      "kind": "http-error",
+      "method": "POST",
+      "url": "http://127.0.0.1:5173/api/conversations/not-a-uuid/join",
+      "status": 422
+    },
+    {
+      "label": "Alice",
+      "kind": "http-error",
+      "method": "POST",
+      "url": "http://127.0.0.1:5173/api/conversations/00000000-0000-4000-8000-000000000000/join",
+      "status": 404
+    },
+    {
+      "label": "Alice",
+      "kind": "http-error",
+      "method": "POST",
+      "url": "http://127.0.0.1:5173/api/v1/ws/ticket",
+      "status": 403
+    },
+    {
+      "label": "Alice",
+      "kind": "http-error",
+      "method": "POST",
+      "url": "http://127.0.0.1:5173/api/v1/ws/ticket",
+      "status": 401
+    },
+    {
+      "label": "Alice",
+      "kind": "http-error",
+      "method": "POST",
+      "url": "http://127.0.0.1:5173/api/v1/ws/ticket",
+      "status": 401
+    },
+    {
+      "label": "Alice",
+      "kind": "requestfailed",
+      "method": "GET",
+      "url": "http://127.0.0.1:5173/api/conversations",
+      "error": "net::ERR_INTERNET_DISCONNECTED"
+    },
+    {
+      "label": "Alice",
+      "kind": "requestfailed",
+      "method": "GET",
+      "url": "http://127.0.0.1:5173/api/conversations",
+      "error": "net::ERR_INTERNET_DISCONNECTED"
+    }
+  ],
+  "browserLog": [
+    {
+      "label": "Alice",
+      "kind": "console:debug",
+      "text": "[vite] connecting..."
+    },
+    {
+      "label": "Alice",
+      "kind": "console:debug",
+      "text": "[vite] connected."
+    },
+    {
+      "label": "Alice",
+      "kind": "console:info",
+      "text": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:warning",
+      "text": "[IndexedDbSignalProtocolStore] Database encryption key stored in IndexedDB. Ensure Content Security Policy (CSP) is configured to mitigate XSS risks."
+    },
+    {
+      "label": "Alice",
+      "kind": "console:warning",
+      "text": "Content recovery keeps resendable content in a store whose key shares its storage (protocol.contentRecovery.mode 'allow-co-located-key') {category: E2EE, data: Object}"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping prekey with invalid key_id: 0"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Uploading 12 prekeys (filtered from 102 )"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Uploading 2 prekeys (filtered from 2 )"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:debug",
+      "text": "[vite] connecting..."
+    },
+    {
+      "label": "Bob",
+      "kind": "console:debug",
+      "text": "[vite] connected."
+    },
+    {
+      "label": "Bob",
+      "kind": "console:info",
+      "text": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:warning",
+      "text": "[IndexedDbSignalProtocolStore] Database encryption key stored in IndexedDB. Ensure Content Security Policy (CSP) is configured to mitigate XSS risks."
+    },
+    {
+      "label": "Bob",
+      "kind": "console:warning",
+      "text": "Content recovery keeps resendable content in a store whose key shares its storage (protocol.contentRecovery.mode 'allow-co-located-key') {category: E2EE, data: Object}"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping prekey with invalid key_id: 0"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Uploading 12 prekeys (filtered from 102 )"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Uploading 2 prekeys (filtered from 2 )"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:warning",
+      "text": "Content recovery keeps resendable content in a store whose key shares its storage (protocol.contentRecovery.mode 'allow-co-located-key') {category: E2EE, data: Object}"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] generating-keys: 20% - Creating your encryption keys..."
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 75% - Syncing keys to your account..."
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 85% - Syncing keys to your account..."
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Uploading 2 prekeys (filtered from 2 )"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 95% - Keys synced"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] complete: 100% - Your device is secured"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:warning",
+      "text": "Content recovery keeps resendable content in a store whose key shares its storage (protocol.contentRecovery.mode 'allow-co-located-key') {category: E2EE, data: Object}"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] generating-keys: 20% - Creating your encryption keys..."
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 75% - Syncing keys to your account..."
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Uploading 2 prekeys (filtered from 2 )"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 85% - Syncing keys to your account..."
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Uploading 2 prekeys (filtered from 2 )"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 95% - Keys synced"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] complete: 100% - Your device is secured"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:warning",
+      "text": "Content recovery keeps resendable content in a store whose key shares its storage (protocol.contentRecovery.mode 'allow-co-located-key') {category: E2EE, data: Object}"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[Crypto] generating-keys: 20% - Creating your encryption keys..."
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 75% - Syncing keys to your account..."
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Uploading 2 prekeys (filtered from 2 )"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 85% - Syncing keys to your account..."
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Uploading 2 prekeys (filtered from 2 )"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 95% - Keys synced"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[Crypto] complete: 100% - Your device is secured"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:warning",
+      "text": "Content recovery keeps resendable content in a store whose key shares its storage (protocol.contentRecovery.mode 'allow-co-located-key') {category: E2EE, data: Object}"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[Crypto] generating-keys: 20% - Creating your encryption keys..."
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 75% - Syncing keys to your account..."
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Uploading 2 prekeys (filtered from 2 )"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 85% - Syncing keys to your account..."
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Uploading 2 prekeys (filtered from 2 )"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 95% - Keys synced"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[Crypto] complete: 100% - Your device is secured"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:log",
+      "text": "[RELAY] Uploading 2 prekeys (filtered from 2 )"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:warning",
+      "text": "Content recovery keeps resendable content in a store whose key shares its storage (protocol.contentRecovery.mode 'allow-co-located-key') {category: E2EE, data: Object}"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] generating-keys: 20% - Creating your encryption keys..."
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 75% - Syncing keys to your account..."
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 85% - Syncing keys to your account..."
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Uploading 2 prekeys (filtered from 2 )"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 95% - Keys synced"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] complete: 100% - Your device is secured"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:warning",
+      "text": "Content recovery keeps resendable content in a store whose key shares its storage (protocol.contentRecovery.mode 'allow-co-located-key') {category: E2EE, data: Object}"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] generating-keys: 20% - Creating your encryption keys..."
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 75% - Syncing keys to your account..."
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Uploading 2 prekeys (filtered from 2 )"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 85% - Syncing keys to your account..."
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Uploading 2 prekeys (filtered from 2 )"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 95% - Keys synced"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] complete: 100% - Your device is secured"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Uploading 2 prekeys (filtered from 2 )"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:error",
+      "text": "[MultiDevice] Failed to establish session {category: MultiDevice, error: Error: deviceId must be a non-negative integer\n    at Object.create (http://127.0.0.1:5173/node_mod…, data: Object} undefined"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:error",
+      "text": "[MultiDevice] Failed to establish session {category: MultiDevice, error: Error: deviceId must be a non-negative integer\n    at Object.create (http://127.0.0.1:5173/node_mod…, data: Object} undefined"
+    },
+    {
+      "label": "Bob",
+      "kind": "console:error",
+      "text": "[MultiDevice] Failed to establish session {category: MultiDevice, error: Error: deviceId must be a non-negative integer\n    at Object.create (http://127.0.0.1:5173/node_mod…, data: Object} undefined"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:error",
+      "text": "[MultiDevice] Failed to establish session {category: MultiDevice, error: Error: deviceId must be a non-negative integer\n    at Object.create (http://127.0.0.1:5173/node_mod…, data: Object} undefined"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:error",
+      "text": "[MultiDevice] Failed to establish session {category: MultiDevice, error: Error: deviceId must be a non-negative integer\n    at Object.create (http://127.0.0.1:5173/node_mod…, data: Object} undefined"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:error",
+      "text": "[MultiDevice] Failed to establish session {category: MultiDevice, error: Error: deviceId must be a non-negative integer\n    at Object.create (http://127.0.0.1:5173/node_mod…, data: Object} undefined"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:error",
+      "text": "[MultiDevice] Failed to establish session {category: MultiDevice, error: Error: deviceId must be a non-negative integer\n    at Object.create (http://127.0.0.1:5173/node_mod…, data: Object} undefined"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:error",
+      "text": "[MultiDevice] Failed to establish session {category: MultiDevice, error: Error: deviceId must be a non-negative integer\n    at Object.create (http://127.0.0.1:5173/node_mod…, data: Object} undefined"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:error",
+      "text": "[MultiDevice] Failed to establish session {category: MultiDevice, error: Error: deviceId must be a non-negative integer\n    at Object.create (http://127.0.0.1:5173/node_mod…, data: Object} undefined"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:debug",
+      "text": "[vite] connecting..."
+    },
+    {
+      "label": "Alice",
+      "kind": "console:debug",
+      "text": "[vite] connected."
+    },
+    {
+      "label": "Alice",
+      "kind": "console:info",
+      "text": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:warning",
+      "text": "Content recovery keeps resendable content in a store whose key shares its storage (protocol.contentRecovery.mode 'allow-co-located-key') {category: E2EE, data: Object}"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] generating-keys: 20% - Creating your encryption keys..."
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 75% - Syncing keys to your account..."
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 85% - Syncing keys to your account..."
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Uploading 2 prekeys (filtered from 2 )"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 95% - Keys synced"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] complete: 100% - Your device is secured"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:warning",
+      "text": "Content recovery keeps resendable content in a store whose key shares its storage (protocol.contentRecovery.mode 'allow-co-located-key') {category: E2EE, data: Object}"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] generating-keys: 20% - Creating your encryption keys..."
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 75% - Syncing keys to your account..."
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Uploading 2 prekeys (filtered from 2 )"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 85% - Syncing keys to your account..."
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Uploading 2 prekeys (filtered from 2 )"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 95% - Keys synced"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] complete: 100% - Your device is secured"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Uploading 2 prekeys (filtered from 2 )"
+    },
+    {
+      "label": "Alice",
+      "kind": "http-error",
+      "method": "POST",
+      "url": "http://127.0.0.1:5173/api/conversations/not-a-uuid/join",
+      "status": 422
+    },
+    {
+      "label": "Alice",
+      "kind": "console:error",
+      "text": "Failed to load resource: the server responded with a status of 422 (Unprocessable Entity)"
+    },
+    {
+      "label": "Alice",
+      "kind": "http-error",
+      "method": "POST",
+      "url": "http://127.0.0.1:5173/api/conversations/00000000-0000-4000-8000-000000000000/join",
+      "status": 404
+    },
+    {
+      "label": "Alice",
+      "kind": "console:error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:warning",
+      "text": "Content recovery keeps resendable content in a store whose key shares its storage (protocol.contentRecovery.mode 'allow-co-located-key') {category: E2EE, data: Object}"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] generating-keys: 20% - Creating your encryption keys..."
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 75% - Syncing keys to your account..."
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 85% - Syncing keys to your account..."
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Uploading 2 prekeys (filtered from 2 )"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 95% - Keys synced"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] complete: 100% - Your device is secured"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:warning",
+      "text": "Content recovery keeps resendable content in a store whose key shares its storage (protocol.contentRecovery.mode 'allow-co-located-key') {category: E2EE, data: Object}"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] generating-keys: 20% - Creating your encryption keys..."
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 75% - Syncing keys to your account..."
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Uploading 2 prekeys (filtered from 2 )"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 85% - Syncing keys to your account..."
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Uploading 2 prekeys (filtered from 2 )"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 95% - Keys synced"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] complete: 100% - Your device is secured"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Uploading 2 prekeys (filtered from 2 )"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:warning",
+      "text": "Content recovery keeps resendable content in a store whose key shares its storage (protocol.contentRecovery.mode 'allow-co-located-key') {category: E2EE, data: Object}"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] generating-keys: 20% - Creating your encryption keys..."
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 75% - Syncing keys to your account..."
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 85% - Syncing keys to your account..."
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Uploading 2 prekeys (filtered from 2 )"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 95% - Keys synced"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] complete: 100% - Your device is secured"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:warning",
+      "text": "Content recovery keeps resendable content in a store whose key shares its storage (protocol.contentRecovery.mode 'allow-co-located-key') {category: E2EE, data: Object}"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] generating-keys: 20% - Creating your encryption keys..."
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 75% - Syncing keys to your account..."
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Uploading 2 prekeys (filtered from 2 )"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 85% - Syncing keys to your account..."
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Uploading 2 prekeys (filtered from 2 )"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 95% - Keys synced"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] complete: 100% - Your device is secured"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Uploading 2 prekeys (filtered from 2 )"
+    },
+    {
+      "label": "Alice",
+      "kind": "http-error",
+      "method": "POST",
+      "url": "http://127.0.0.1:5173/api/v1/ws/ticket",
+      "status": 403
+    },
+    {
+      "label": "Alice",
+      "kind": "console:error",
+      "text": "Failed to load resource: the server responded with a status of 403 (Forbidden)"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:debug",
+      "text": "[vite] connecting..."
+    },
+    {
+      "label": "Eve",
+      "kind": "console:debug",
+      "text": "[vite] connected."
+    },
+    {
+      "label": "Eve",
+      "kind": "console:info",
+      "text": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:warning",
+      "text": "[IndexedDbSignalProtocolStore] Database encryption key stored in IndexedDB. Ensure Content Security Policy (CSP) is configured to mitigate XSS risks."
+    },
+    {
+      "label": "Eve",
+      "kind": "console:warning",
+      "text": "Content recovery keeps resendable content in a store whose key shares its storage (protocol.contentRecovery.mode 'allow-co-located-key') {category: E2EE, data: Object}"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping prekey with invalid key_id: 0"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Uploading 12 prekeys (filtered from 102 )"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Uploading 2 prekeys (filtered from 2 )"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:warning",
+      "text": "Content recovery keeps resendable content in a store whose key shares its storage (protocol.contentRecovery.mode 'allow-co-located-key') {category: E2EE, data: Object}"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[Crypto] generating-keys: 20% - Creating your encryption keys..."
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 75% - Syncing keys to your account..."
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 85% - Syncing keys to your account..."
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Uploading 2 prekeys (filtered from 2 )"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 95% - Keys synced"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[Crypto] complete: 100% - Your device is secured"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:warning",
+      "text": "Content recovery keeps resendable content in a store whose key shares its storage (protocol.contentRecovery.mode 'allow-co-located-key') {category: E2EE, data: Object}"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[Crypto] generating-keys: 20% - Creating your encryption keys..."
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 75% - Syncing keys to your account..."
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Uploading 2 prekeys (filtered from 2 )"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 85% - Syncing keys to your account..."
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Uploading 2 prekeys (filtered from 2 )"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 95% - Keys synced"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[Crypto] complete: 100% - Your device is secured"
+    },
+    {
+      "label": "Eve",
+      "kind": "console:log",
+      "text": "[RELAY] Uploading 2 prekeys (filtered from 2 )"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:debug",
+      "text": "[vite] connecting..."
+    },
+    {
+      "label": "Alice",
+      "kind": "console:debug",
+      "text": "[vite] connected."
+    },
+    {
+      "label": "Alice",
+      "kind": "console:info",
+      "text": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:warning",
+      "text": "Content recovery keeps resendable content in a store whose key shares its storage (protocol.contentRecovery.mode 'allow-co-located-key') {category: E2EE, data: Object}"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] generating-keys: 20% - Creating your encryption keys..."
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 75% - Syncing keys to your account..."
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 85% - Syncing keys to your account..."
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Uploading 2 prekeys (filtered from 2 )"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 95% - Keys synced"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] complete: 100% - Your device is secured"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:warning",
+      "text": "Content recovery keeps resendable content in a store whose key shares its storage (protocol.contentRecovery.mode 'allow-co-located-key') {category: E2EE, data: Object}"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] generating-keys: 20% - Creating your encryption keys..."
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 75% - Syncing keys to your account..."
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Uploading 2 prekeys (filtered from 2 )"
+    },
+    {
+      "label": "Alice",
+      "kind": "http-error",
+      "method": "POST",
+      "url": "http://127.0.0.1:5173/api/v1/ws/ticket",
+      "status": 401
+    },
+    {
+      "label": "Alice",
+      "kind": "console:error",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 85% - Syncing keys to your account..."
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Uploading 2 prekeys (filtered from 2 )"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 95% - Keys synced"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[Crypto] complete: 100% - Your device is secured"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:log",
+      "text": "[RELAY] Uploading 2 prekeys (filtered from 2 )"
+    },
+    {
+      "label": "Alice",
+      "kind": "http-error",
+      "method": "POST",
+      "url": "http://127.0.0.1:5173/api/v1/ws/ticket",
+      "status": 401
+    },
+    {
+      "label": "Alice",
+      "kind": "console:error",
+      "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:debug",
+      "text": "[vite] connecting..."
+    },
+    {
+      "label": "Alice",
+      "kind": "console:debug",
+      "text": "[vite] connected."
+    },
+    {
+      "label": "Alice",
+      "kind": "console:info",
+      "text": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"
+    },
+    {
+      "label": "Alice",
+      "kind": "requestfailed",
+      "method": "GET",
+      "url": "http://127.0.0.1:5173/api/conversations",
+      "error": "net::ERR_INTERNET_DISCONNECTED"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:error",
+      "text": "Failed to load resource: net::ERR_INTERNET_DISCONNECTED"
+    },
+    {
+      "label": "Alice",
+      "kind": "requestfailed",
+      "method": "GET",
+      "url": "http://127.0.0.1:5173/api/conversations",
+      "error": "net::ERR_INTERNET_DISCONNECTED"
+    },
+    {
+      "label": "Alice",
+      "kind": "console:error",
+      "text": "Failed to load resource: net::ERR_INTERNET_DISCONNECTED"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:debug",
+      "text": "[vite] connecting..."
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:debug",
+      "text": "[vite] connected."
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:info",
+      "text": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:debug",
+      "text": "[vite] connecting..."
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:debug",
+      "text": "[vite] connected."
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:info",
+      "text": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:warning",
+      "text": "[IndexedDbSignalProtocolStore] Database encryption key stored in IndexedDB. Ensure Content Security Policy (CSP) is configured to mitigate XSS risks."
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:warning",
+      "text": "Content recovery keeps resendable content in a store whose key shares its storage (protocol.contentRecovery.mode 'allow-co-located-key') {category: E2EE, data: Object}"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping prekey with invalid key_id: 0"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Skipping excess KEM one-time prekey"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Uploading 12 prekeys (filtered from 102 )"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Uploading 2 prekeys (filtered from 2 )"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:warning",
+      "text": "Content recovery keeps resendable content in a store whose key shares its storage (protocol.contentRecovery.mode 'allow-co-located-key') {category: E2EE, data: Object}"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[Crypto] generating-keys: 20% - Creating your encryption keys..."
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 75% - Syncing keys to your account..."
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 85% - Syncing keys to your account..."
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Uploading 2 prekeys (filtered from 2 )"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 95% - Keys synced"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[Crypto] complete: 100% - Your device is secured"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:warning",
+      "text": "Content recovery keeps resendable content in a store whose key shares its storage (protocol.contentRecovery.mode 'allow-co-located-key') {category: E2EE, data: Object}"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[Crypto] generating-keys: 20% - Creating your encryption keys..."
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 75% - Syncing keys to your account..."
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Uploading 2 prekeys (filtered from 2 )"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 85% - Syncing keys to your account..."
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Uploading 2 prekeys (filtered from 2 )"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[Crypto] uploading: 95% - Keys synced"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[Crypto] complete: 100% - Your device is secured"
+    },
+    {
+      "label": "Mobile",
+      "kind": "console:log",
+      "text": "[RELAY] Uploading 2 prekeys (filtered from 2 )"
+    }
+  ]
+}

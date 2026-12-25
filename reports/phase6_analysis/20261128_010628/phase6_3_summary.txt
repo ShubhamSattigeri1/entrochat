@@ -1,0 +1,31 @@
+ENTROCHAT - PHASE 6.3 SPATIAL DEPENDENCE
+====================================================
+Frames: 488
+Pixel locations: 660
+Grid dimensions: 22 rows x 30 columns
+
+HORIZONTAL NEIGHBOR CORRELATION
+count: 638
+mean: -0.003906
+median: -0.002560
+mean_absolute: 0.041279
+p90_absolute: 0.086382
+
+VERTICAL NEIGHBOR CORRELATION
+count: 630
+mean: -0.002420
+median: -0.001873
+mean_absolute: 0.040413
+p90_absolute: 0.083449
+
+FRAME-WISE MEAN RESIDUAL
+Mean: -0.093902
+Standard deviation: 0.104064
+Minimum: -0.519697
+Maximum: 0.174242
+
+LIMITATIONS
+Neighbor correlation checks only selected spatial relationships.
+Low correlation does not prove independence.
+These are processed webcam residuals, not validated
+independent entropy samples.

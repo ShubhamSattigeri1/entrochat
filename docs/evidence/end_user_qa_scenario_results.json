@@ -1,0 +1,357 @@
+{
+  "generatedAt": "2026-12-10T06:10:51.419Z",
+  "results": [
+    {
+      "id": "E2E-001",
+      "title": "First-time welcome screen explains the application",
+      "status": "PASS",
+      "expected": "Landing screen explains the purpose and provides a clear way to begin.",
+      "actual": "Purpose and start action were visible.",
+      "evidence": "docs/screenshots/end_user_qa/01-welcome-desktop.png"
+    },
+    {
+      "id": "E2E-002",
+      "title": "Blank and whitespace-only display names are rejected in the UI",
+      "status": "PASS",
+      "expected": "Continue is disabled for empty and whitespace-only names.",
+      "actual": "emptyDisabled=true; whitespaceDisabled=true.",
+      "evidence": ""
+    },
+    {
+      "id": "E2E-003",
+      "title": "Display name boundary is constrained to 40 characters",
+      "status": "PASS",
+      "expected": "The input accepts no more than 40 characters.",
+      "actual": "Input value length after entering 41 characters was 40.",
+      "evidence": ""
+    },
+    {
+      "id": "E2E-004",
+      "title": "Identity creation leads to a structured device-registration step",
+      "status": "PASS",
+      "expected": "After naming the user, the app shows a clear registration process.",
+      "actual": "Device Registration wizard appeared.",
+      "evidence": "docs/screenshots/end_user_qa/02-device-registration.png"
+    },
+    {
+      "id": "E2E-005",
+      "title": "Participant identity is created and retained by the browser",
+      "status": "PASS",
+      "expected": "A participant identifier is created and retained locally.",
+      "actual": "Participant created with a non-empty UUID.",
+      "evidence": "docs/screenshots/end_user_qa/02-device-registration.png"
+    },
+    {
+      "id": "E2E-006",
+      "title": "Three-step device registration completes and opens the conversation hub",
+      "status": "PASS",
+      "expected": "The user can complete token, device registration, and crypto connection steps.",
+      "actual": "Conversation hub rendered after all three steps.",
+      "evidence": ""
+    },
+    {
+      "id": "E2E-007",
+      "title": "A second participant can independently register a device",
+      "status": "PASS",
+      "expected": "A second browser profile can create and register an independent identity.",
+      "actual": "Bob reached the conversation hub in a separate browser context.",
+      "evidence": ""
+    },
+    {
+      "id": "E2E-008",
+      "title": "A participant can create a conversation and receive its identifier",
+      "status": "PASS",
+      "expected": "Creating a conversation opens the chat and exposes a UUID to share.",
+      "actual": "Conversation d84ca2c7-b1fd-41fa-8781-eaeeb2abc013 opened in the chat screen.",
+      "evidence": "docs/screenshots/end_user_qa/03-conversation-created.png"
+    },
+    {
+      "id": "E2E-009",
+      "title": "A second participant can join using the shared identifier",
+      "status": "PASS",
+      "expected": "Joining with the UUID adds the participant and opens the chat.",
+      "actual": "Join returned HTTP 200.",
+      "evidence": "docs/screenshots/end_user_qa/04-bob-joined.png"
+    },
+    {
+      "id": "E2E-010",
+      "title": "Conversation roster updates for the conversation creator",
+      "status": "FAIL",
+      "expected": "Both participants are visible to Alice after Bob joins.",
+      "actual": "Alice showed 1 participant tag(s), while Bob showed 2.",
+      "evidence": ""
+    },
+    {
+      "id": "E2E-011",
+      "title": "The creator can send immediately after another participant joins",
+      "status": "FAIL",
+      "expected": "Alice can send to Bob without needing to leave and re-enter the room.",
+      "actual": "Message was not delivered. UI error: No recipient found; draft retained=true.",
+      "evidence": "docs/screenshots/end_user_qa/05-stale-roster-send-failure.png"
+    },
+    {
+      "id": "E2E-012",
+      "title": "Re-entering the room refreshes the participant roster",
+      "status": "PASS",
+      "expected": "Returning to the conversation and joining again shows both participants.",
+      "actual": "Alice showed 2 participant tag(s) after rejoin (HTTP 200).",
+      "evidence": ""
+    },
+    {
+      "id": "E2E-013",
+      "title": "Encrypted message delivery works after the roster is refreshed",
+      "status": "FAIL",
+      "expected": "Bob receives the message sent by Alice.",
+      "actual": "Bob did not display the message within 15 seconds.",
+      "evidence": "docs/screenshots/end_user_qa/06-message-delivered.png"
+    },
+    {
+      "id": "E2E-014",
+      "title": "Sender receives immediate local confirmation for a sent message",
+      "status": "FAIL",
+      "expected": "The sender sees their own message and delivery state in the conversation.",
+      "actual": "Alice’s transcript did not show the message after sending.",
+      "evidence": ""
+    },
+    {
+      "id": "E2E-015",
+      "title": "Bidirectional encrypted reply delivery works",
+      "status": "FAIL",
+      "expected": "Alice receives Bob’s reply.",
+      "actual": "Alice did not display the reply within 15 seconds.",
+      "evidence": ""
+    },
+    {
+      "id": "E2E-016",
+      "title": "Blank and whitespace-only messages cannot be submitted",
+      "status": "PASS",
+      "expected": "The send control is disabled and no empty message is created.",
+      "actual": "initialBlank=true; whitespaceDisabled=true.",
+      "evidence": ""
+    },
+    {
+      "id": "E2E-017",
+      "title": "Unicode and script-like special characters are handled safely",
+      "status": "FAIL",
+      "expected": "Special characters round-trip as text and are not executed.",
+      "actual": "The special-character message did not round-trip visibly.",
+      "evidence": ""
+    },
+    {
+      "id": "E2E-018",
+      "title": "Message input enforces the 4000-character boundary",
+      "status": "PASS",
+      "expected": "No more than 4000 characters can be entered.",
+      "actual": "Input value length after entering 4001 characters was 4000.",
+      "evidence": ""
+    },
+    {
+      "id": "E2E-019",
+      "title": "Rapid repeated submission does not create duplicate envelopes",
+      "status": "BLOCKED",
+      "expected": "One intentional send results in one envelope submission.",
+      "actual": "BLOCKED: the upstream E2EE session/send failure prevented any envelope submission, so duplicate behavior could not be exercised.",
+      "evidence": ""
+    },
+    {
+      "id": "E2E-020",
+      "title": "Refresh preserves access to the conversation workspace",
+      "status": "PASS",
+      "expected": "After refresh, the user can return to the conversation context with minimal friction.",
+      "actual": "Refresh returned to the conversation hub; the active conversation was not reopened.",
+      "evidence": ""
+    },
+    {
+      "id": "E2E-021",
+      "title": "Previous messages are restored after refresh and rejoin",
+      "status": "BLOCKED",
+      "expected": "Messages received before refresh remain visible after re-entering the room.",
+      "actual": "BLOCKED: no E2EE message had been delivered because of the upstream session-establishment failure, so E2EE history restoration could not be exercised (it was visible before refresh: false).",
+      "evidence": "docs/screenshots/end_user_qa/07-history-after-refresh.png"
+    },
+    {
+      "id": "E2E-022",
+      "title": "Malformed conversation identifiers produce a clear validation message",
+      "status": "FAIL",
+      "expected": "The user is told how to correct the identifier without technical noise.",
+      "actual": "Displayed error: [object Object].",
+      "evidence": "docs/screenshots/end_user_qa/08-malformed-conversation-id.png"
+    },
+    {
+      "id": "E2E-023",
+      "title": "A well-formed but unknown conversation identifier is handled clearly",
+      "status": "PASS",
+      "expected": "A concise not-found message is displayed.",
+      "actual": "Displayed error: Conversation does not exist.",
+      "evidence": ""
+    },
+    {
+      "id": "E2E-024",
+      "title": "Verification dialog opens and supports Escape dismissal",
+      "status": "FAIL",
+      "expected": "The dialog is accessible and Escape closes it.",
+      "actual": "dialogOpened=true; activeElementBeforeEscape=BODY; stillOpenAfterEscape=true.",
+      "evidence": ""
+    },
+    {
+      "id": "E2E-025",
+      "title": "Safety number generation reaches pending verification",
+      "status": "FAIL",
+      "expected": "The app generates a safety number and marks the contact pending verification.",
+      "actual": "Pending Verification was absent. Error: No pinned identity exists for user 3f85ffa8-cb3c-488b-bbd4-37dca5fb7cec.",
+      "evidence": "docs/screenshots/end_user_qa/09-verification-result.png"
+    },
+    {
+      "id": "E2E-026",
+      "title": "Encryption status messaging is consistent across the user journey",
+      "status": "FAIL",
+      "expected": "The app gives one consistent, accurate encryption status throughout.",
+      "actual": "Hub explicitly says messages are not E2EE, while chat badge says E2EE enabled.",
+      "evidence": "docs/screenshots/end_user_qa/10-encryption-claim-contradiction.png"
+    },
+    {
+      "id": "E2E-027",
+      "title": "Leaving removes the participant from the conversation",
+      "status": "PASS",
+      "expected": "After Leave, the participant membership is removed and the UI returns to the hub.",
+      "actual": "Alice was removed and returned to the hub.",
+      "evidence": ""
+    },
+    {
+      "id": "E2E-028",
+      "title": "Chat connection recovers after a transient network outage",
+      "status": "FAIL",
+      "expected": "The UI reports reconnection and returns to Connected without losing the room.",
+      "actual": "During outage: ✦ Conversation d84ca2c7-b1fd-41fa-8781-eaeeb2abc013 🔒 End-to-End EncryptedUnverified⏳ Establishing secure session… Connected Verify Identity Leave. After recovery: ✦ Conversation d84ca2c7-b1fd-41fa-8781-eaeeb2abc013 🔒 End-to-End EncryptedUnverified⏳ Establishing secure session… Connected Verify Identity Leave.",
+      "evidence": "docs/screenshots/end_user_qa/11-network-recovery.png"
+    },
+    {
+      "id": "E2E-029",
+      "title": "A new participant only sees conversations they are authorized to access",
+      "status": "FAIL",
+      "expected": "Users should not see unrelated private conversation metadata.",
+      "actual": "Eve saw 5 available conversation row(s) without joining any room.",
+      "evidence": "docs/screenshots/end_user_qa/12-conversation-privacy-list.png"
+    },
+    {
+      "id": "E2E-030",
+      "title": "Conversation membership requires owner or invite authorization",
+      "status": "FAIL",
+      "expected": "An unrelated participant cannot join a conversation solely by knowing its UUID.",
+      "actual": "Eve join returned HTTP 200.",
+      "evidence": "docs/screenshots/end_user_qa/13-open-room-join.png"
+    },
+    {
+      "id": "E2E-031",
+      "title": "Conversation history rejects a non-member participant identifier",
+      "status": "PASS",
+      "expected": "History returns 403 to a participant who is not a member.",
+      "actual": "History request for a newly created non-member returned HTTP 403.",
+      "evidence": ""
+    },
+    {
+      "id": "E2E-032",
+      "title": "Device authentication cannot be self-issued for an arbitrary user",
+      "status": "FAIL",
+      "expected": "Only an authenticated enrollment flow can mint a device token.",
+      "actual": "Unauthenticated token request for the test participant returned HTTP 201.",
+      "evidence": ""
+    },
+    {
+      "id": "E2E-033",
+      "title": "Device metadata requires authentication",
+      "status": "FAIL",
+      "expected": "Device identity and registration metadata are not publicly retrievable.",
+      "actual": "Unauthenticated device-list request returned HTTP 200.",
+      "evidence": ""
+    },
+    {
+      "id": "E2E-034",
+      "title": "Envelope submission verifies the authenticated sender",
+      "status": "FAIL",
+      "expected": "A caller cannot submit an envelope claiming another participant’s sender identity.",
+      "actual": "Unauthenticated sender-spoofing submission returned HTTP 500.",
+      "evidence": ""
+    },
+    {
+      "id": "E2E-035",
+      "title": "Offline envelope pull requires authentication",
+      "status": "FAIL",
+      "expected": "Only the target device can pull its queued envelopes.",
+      "actual": "Unauthenticated envelope pull returned HTTP 200.",
+      "evidence": ""
+    },
+    {
+      "id": "E2E-036",
+      "title": "No plaintext-capable relay path bypasses the advertised E2EE boundary",
+      "status": "FAIL",
+      "expected": "The server should not expose an alternate path that persists or relays plaintext.",
+      "actual": "The legacy WebSocket relayed and persisted the literal plaintext payload (ack type=message_ack).",
+      "evidence": "docs/screenshots/end_user_qa/14-legacy-plaintext-path.png"
+    },
+    {
+      "id": "E2E-037",
+      "title": "The UI recovers from an expired device token",
+      "status": "FAIL",
+      "expected": "The user is offered token renewal or reauthentication and can restore the session.",
+      "actual": "Header after invalid token: ✦ Conversation d84ca2c7-b1fd-41fa-8781-eaeeb2abc013 🔒 End-to-End EncryptedUnverified⏳ Establishing secure session… Connected Verify Identity Leave. Error: Token not found.",
+      "evidence": "docs/screenshots/end_user_qa/15-expired-token-recovery.png"
+    },
+    {
+      "id": "E2E-038",
+      "title": "Backend unavailability produces a user-friendly recovery message",
+      "status": "FAIL",
+      "expected": "The UI explains that the server cannot be reached and offers an actionable next step.",
+      "actual": "Displayed error: Failed to fetch.",
+      "evidence": "docs/screenshots/end_user_qa/16-backend-unavailable.png"
+    },
+    {
+      "id": "E2E-039",
+      "title": "Welcome screen is usable on a 390-pixel mobile viewport",
+      "status": "PASS",
+      "expected": "The mobile layout fits the viewport and keeps the primary form reachable.",
+      "actual": "horizontalOverflow=false.",
+      "evidence": "docs/screenshots/end_user_qa/17-welcome-mobile.png"
+    },
+    {
+      "id": "E2E-040",
+      "title": "Conversation hub fits a 390-pixel mobile viewport",
+      "status": "PASS",
+      "expected": "Cards and conversation rows do not force horizontal scrolling.",
+      "actual": "horizontalOverflow=false.",
+      "evidence": "docs/screenshots/end_user_qa/18-hub-mobile.png"
+    },
+    {
+      "id": "E2E-041",
+      "title": "Chat screen fits and remains operable on mobile",
+      "status": "PASS",
+      "expected": "The composer and send control are visible without horizontal overflow.",
+      "actual": "joinStatus=200; horizontalOverflow=false; sendVisible=true.",
+      "evidence": "docs/screenshots/end_user_qa/19-chat-mobile.png"
+    },
+    {
+      "id": "E2E-042",
+      "title": "Initial landing page loads promptly",
+      "status": "PASS",
+      "expected": "The initial page should become usable within a few seconds on a local server.",
+      "actual": "load event measured 296 ms; DOM nodes=53.",
+      "evidence": ""
+    },
+    {
+      "id": "E2E-043",
+      "title": "Conversation data persists across a backend restart",
+      "status": "PASS",
+      "expected": "The conversation created before the backend restart remains in the isolated SQLite database.",
+      "actual": "The conversation row remained after the backend process was stopped and restarted.",
+      "evidence": "docs/evidence/end_user_qa_database_snapshot.json"
+    },
+    {
+      "id": "E2E-044",
+      "title": "Chat recovers automatically after a backend restart",
+      "status": "FAIL",
+      "expected": "The client obtains a fresh WebSocket ticket and returns to Connected after the backend is available again.",
+      "actual": "The UI remained at Reconnecting; the browser repeatedly attempted the same single-use ticket and logged handshake failures.",
+      "evidence": "docs/screenshots/end_user_qa/20-backend-restart-reconnect.png"
+    }
+  ]
+}

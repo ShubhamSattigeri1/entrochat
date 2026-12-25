@@ -1,0 +1,25 @@
+{
+  "session_id": "9a2ba4bd-f3c9-4f00-9b5a-2b4b65628c4f",
+  "camera": "laptop_webcam",
+  "camera_index": 0,
+  "camera_backend": "MSMF",
+  "actual_resolution": [
+    640,
+    480
+  ],
+  "actual_fps": 30.0,
+  "camera_connection_status": "connected",
+  "capture_status": "completed",
+  "frames_captured": 27,
+  "frames_processed": 27,
+  "frames_rejected": 0,
+  "samples_collected": 8294400,
+  "health_status": "pass",
+  "entropy_status": "unknown",
+  "initialization_duration_seconds": 16.765,
+  "capture_duration_seconds": 10.188,
+  "camera_release_status": "released",
+  "error": null,
+  "production_ready": false,
+  "generated_at": "2026-11-28T19:02:15.779784+00:00"
+}

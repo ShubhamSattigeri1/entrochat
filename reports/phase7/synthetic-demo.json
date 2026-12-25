@@ -1,0 +1,17 @@
+{
+  "session_id": "synthetic-demo",
+  "source": "synthetic_test",
+  "frames_captured": 2,
+  "frames_processed": 2,
+  "frames_rejected": 0,
+  "samples_collected": 614400,
+  "health_status": "pass",
+  "entropy_status": "unknown",
+  "conditioning": "sha256",
+  "trusted_random_source": "python_secrets",
+  "production_ready": false,
+  "discarded_partial_samples": 0,
+  "discard_reasons": [],
+  "bounded_conditioned_outputs": 7,
+  "generated_at": "2026-11-28T19:33:38.579451+00:00"
+}
